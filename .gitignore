@@ -1,5 +1,7 @@
 /target
+/target-wsl
 *.d
 *.o
 *.elf
 *.bin
+!crates/da-boot/src/boot/pnd110_bl2ext_hook.bin

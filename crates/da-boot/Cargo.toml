@@ -27,3 +27,5 @@ tempfile = "3.27.0"
 hacc = { git = "https://github.com/shomykohai/hacc", version = "0.1.0" }
 acon = { workspace = true }
 kdam = "0.6.4"
+sha2 = "0.10.9"
+hex = "0.4.3"
